@@ -15,58 +15,27 @@
   ],
   "sites": [
     {"key": "豆瓣2", "name": "💖专业影音💖星辰光影⭐", "type": 3, "api": "csp_Douban", "searchable": 0},
-
-    {
-      "key": "v3_py_kanke",
-      "name": "🦊看客｜直链",
-      "type": 3,
-      "api": "https://gitee.com/q309972108/tv/raw/master/tv/js/skapp.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "host": "https://kankelm.cn:2024/appdomain.txt",
-        "key": "ygcnbcvybqqckwqy",
-        "iv": "1583560747143708"
-      }
-    },
-   
-  
-
-  
-    {
-      "key": "v3_js_xinshanlei",
-      "name": "🦊新闪雷｜MP直连",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/新闪雷.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-  
-
-   
-
-   
-
     {"key": "gh_py_huayi", "name": "📹华谊｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/qist/tvbox/master/py/华谊影视.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "gh_py_xpg", "name": "📹小苹果｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "SZ", "name": "📹山楂 4K影视", "type": 3, "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"},
     {"key": "懂骗", "name": "📹懂片4K", "type": 3, "api": "https://meow.668yun.top/api/s/ZYpfL0zwfl8JPrvmGZiFxSbVo2T83fWN/懂片.py"},
-    {"key": "影", "name": "📹影4K", "type": 3, "api": "https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py"},
-    {"key": "橘汁", "name": "📹橘汁4K", "type": 3, "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"},
+    {"key": "影","name": "📹影4K","type": 3,"api": "https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py"},
+    {"key": "小鹿","name": "📹小路4K","type": 3,"api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py"},
+    {"key": "橘汁","name": "📹橘汁4K","type": 3,"api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"},
     {"key": "咕噜", "name": "📹咕噜4K", "type": 3, "api": "https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py", "searchable": 1},
     {"key": "4kav", "name": "📹4kv 4K", "type": 3, "api": "https://pan.szfx.top/down.php/1fa2308fcccbbd9d125344104d9ca158.py"},
     {"key": "极影", "name": "📹极影4K", "type": 3, "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"},
     {"key": "分享1", "name": "📹枫叶4K", "type": 3, "api": "https://fastlink.cokey.xyz/f/nZn3Cm/%E6%9E%AB%E5%8F%B6.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "playable": 1},
     {"key": "我的哔哩", "name": "📹我的哔哩4K", "type": 3, "api": "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py"},
     {"key": "哔幕", "name": "📹哔哩4K", "type": 3, "api": "https://meow.668yun.top/api/s/unDwdM3nZBachMqnrGmG3bQDcvsubkpb/哔哩影视.py"},
+    {"key": "秒看","name": "秒看|APP","type": 3,"api": "https://pan.szfx.top/down.php/82192de86986cf1d3146ecdcf3b6dc7d.py"},
     {"key": "移动_1", "name": "📹移动｜4K", "type": 3, "api": "csp_Yidong4K", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "timeout": 60},
     {"key": "新瓜子影视", "name": "🍓新瓜影｜秒播", "type": 3, "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maccms2023/tvbox/refs/heads/main/lib/瓜子影视.py", "searchable": 1, "quickSearch": 1, "filterable": 0},
     {"key": "csp_Gz360", "name": "🍓新瓜子┃影视", "type": 3, "api": "csp_Gz360", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "v3_py_kanke", "name": "🦊看客｜直链", "type": 3, "api": "https://gitee.com/q309972108/tv/raw/master/tv/js/skapp.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"host": "https://kankelm.cn:2024/appdomain.txt", "key": "ygcnbcvybqqckwqy", "iv": "1583560747143708"}},
+    {"key": "v3_js_xinshanlei", "name": "🦊新闪雷｜MP直连", "type": 3, "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js", "ext": "https://qist.wyfc.qzz.io/js/新闪雷.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
+    {"name": "大师兄", "key": "大师兄", "type": 3, "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"},
+    {"key": "西瓜","name": "📹西瓜有4K","type": 3,"api": "https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py"},
     {"key": "热播影视", "name": "🚀热播｜影视", "type": 3, "api": "csp_AppRJ", "searchable": 1, "quickSearch": 1, "filterable": 0, "ext": {"url": "http://v.rbotv.cn"}},
     {"key": "Wwys", "name": "🚀糯米┆影视", "type": 3, "api": "csp_Wwys", "searchable": 1, "filterable": 1, "changeable": 1, "ext": "https://vip.wwgz.cn:5200"},
     {"key": "RenRen_JS", "name": "🚀人人丨纯净JS", "type": 3, "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/JS/分享双人.js"},
@@ -76,7 +45,9 @@
     {"key": "天天", "name": "🚀天天｜影视", "type": 3, "api": "csp_TTian", "playerType": 2, "jar": "https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png;md5;939FFBC2941A28CA533F2653FA4B449E", "ext": "7lj763gg0939791h1l3888jig44gi291li"},
     {"key": "专业影音采集", "name": "🚀最大｜影视", "type": 1, "api": "https://api.zuidapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "荐片", "name": "🚀荐片｜影视", "api": "csp_JianPian", "type": 3},
+    {"key": "qkw1", "name": "全看影院", "type": 3, "api": "https://mpimg.cn/down.php/dd661a252935cd30df6aa185e23d4488.py", "searchable": 1},
     {"key": "4k", "name": "🚀kk影视", "type": 3, "api": "https://jsnz.pages.dev/f/af676592.py"},
+    {"key": "红果", "name": "红果", "type": 3, "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py"},
     {"key": "腾优爱芒B", "name": "🚀优优丨影视", "type": 3, "api": "https://mpimg.cn/down.php/d40402848cc35e9f2fa1351557f2af1c.js", "changeable": 0},
     {"key": "藤藤", "name": "📹图腾｜4K", "type": 3, "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js", "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png"},
     {"key": "csp_sp_柠檬影视", "name": "37┃柠檬", "type": 3, "api": "csp_Nmvod", "playerType": 2, "jar": "https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png;md5;939FFBC2941A28CA533F2653FA4B449E", "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},

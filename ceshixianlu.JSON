@@ -15,6 +15,364 @@
   ],
   "sites": [
     {"key": "豆瓣2", "name": "💖专业影音💖星辰光影⭐", "type": 3, "api": "csp_Douban", "searchable": 0},
+{
+      "key": "v3_py_danta",
+      "name": "📹蛋挞日韩｜4K影视",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/蛋挞.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_jubaba",
+      "name": "📹剧爸爸｜4K影视",
+      "type": 3,
+      "api": "https://raw.gitcode.com/u013624795/jk/blobs/889607677b83f991a1d37b290138c7be2add46c5/%E5%89%A7%E7%88%B8%E7%88%B8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_9523",
+      "name": "📹9523｜4K影视",
+      "type": 3,
+      "api": "https://raw.gitcode.com/u013624795/jk/blobs/bbeaf0a5a50b065a575fb19732921cf201565c00/92523%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_leibiao",
+      "name": "📹雷彪｜4K影视",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/雷彪4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_kaiduan",
+      "name": "📹开端｜4K秒播",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/开端.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_iys",
+      "name": "📹爱影视大全｜4K",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/iys.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_naishi",
+      "name": "📹耐视｜4K影视",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/ns.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_aidianying",
+      "name": "📹爱电影｜4K秒播",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/爱电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_aigua",
+      "name": "📹爱瓜TV｜4K影视",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/爱瓜TVAPP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_bajie",
+      "name": "📹八戒｜4K影视",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/bj.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_kanke",
+      "name": "📹看客｜4K影视",
+      "type": 3,
+      "api": "https://gitee.com/q309972108/tv/raw/master/tv/js/skapp.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "host": "https://kankelm.cn:2024/appdomain.txt",
+        "key": "ygcnbcvybqqckwqy",
+        "iv": "1583560747143708"
+      }
+    },
+    {
+      "key": "v3_py_yangkuyun",
+      "name": "📹央库云｜央视全库",
+      "type": 3,
+      "api": "https://7337.kstore.space/py/央库云.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "v3_py_hema_dj",
+      "name": "🎭河马短剧｜极速PY",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/河马.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_xifu_dj",
+      "name": "🎭喜福短剧｜极速PY",
+      "type": 3,
+      "api": "https://raw.gitcode.com/u013624795/jk/blobs/65cd6e302e6efd1b08ba91ed3da05b27257d562c/%E5%96%9C%E7%A6%8F%E7%9F%AD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_py_xifan_dj",
+      "name": "🎭稀饭短剧｜极速PY",
+      "type": 3,
+      "api": "https://8877.kstore.space/js/西饭短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+{
+      "key": "v3_js_huoyun",
+      "name": "🦊火云｜4K直解JS",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/hy.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_dyrs",
+      "name": "🦊电影人生｜直解JS",
+      "type": 3,
+      "api": "https://raw.gitcode.com/u013624795/jk/blobs/cc407ce63927881c7715b5d6b3e6d494c6822798/%E7%94%B5%E5%BD%B1%E4%BA%BA%E7%94%9F.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_siyecao",
+      "name": "🦊四叶草｜4K直连",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/get.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "host": "https://8877.kstore.space/jar/sss.txt",
+        "key": "wNCwbXzr0Bm6cS2C",
+        "init": "V122",
+        "api": 2,
+        "ua": "okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "v3_js_yebao",
+      "name": "🦊叶宝｜4K直连",
+      "type": 3,
+      "api": "https://8877.kstore.space/jar/get.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "host": "https://8877.kstore.space/jar/500.txt",
+        "key": "1vi33w2pAHEm8Y6U",
+        "init": "V122",
+        "api": 2,
+        "ua": "okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "v3_js_maitian",
+      "name": "🦊麦田影院｜直连JS",
+      "type": 3,
+      "api": "https://raw.gitcode.com/u013624795/jk/blobs/17e22b83665ef4617b1710e6f0d8f7ae8ae2782a/123.js",
+      "ext": "https://raw.gitcode.com/u013624795/jk/blobs/28b8052442dd669086795bf636b3956b1a41fb98/%E9%BA%A6%E7%94%B0%E5%BD%B1%E9%99%A2.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_gangwan",
+      "name": "🦊港湾｜4K直连",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "ext": "https://8877.kstore.space/jar/港湾.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_xinshanlei",
+      "name": "🦊新闪雷｜MP4直连",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "ext": "https://qist.wyfc.qzz.io/js/新闪雷.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_ntdm",
+      "name": "🦊NT动漫｜高清直连",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "ext": "https://qist.wyfc.qzz.io/js/NT动漫.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_qukanba",
+      "name": "🦊去看吧｜高清动漫",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "ext": "https://qist.wyfc.qzz.io/js/去看吧.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_js_caigou",
+      "name": "🦊搜狗官源｜直连JS",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "ext": "https://qist.wyfc.qzz.io/js/菜狗.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+{
+      "key": "v3_vod_xiaomianyang",
+      "name": "⚡小绵阳｜直连秒播",
+      "type": 1,
+      "api": "https://vs.okcdn100.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "v3_vod_jianan",
+      "name": "⚡建安｜直连秒播",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "v3_vod_baidu",
+      "name": "⚡百度｜直连秒播",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_vod_yinghua",
+      "name": "⚡樱花｜直连秒播",
+      "type": 1,
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_vod_jinying",
+      "name": "⚡金鹰｜直连秒播",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_vod_kuaiche",
+      "name": "⚡快车｜直连秒播",
+      "type": 1,
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_vod_xinlang",
+      "name": "⚡新浪｜直连秒播",
+      "type": 1,
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "v3_vod_ckzy",
+      "name": "⚡CK资源｜直连秒播",
+      "type": 1,
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
     {"key": "gh_py_huayi", "name": "📹华谊｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/qist/tvbox/master/py/华谊影视.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "gh_py_xpg", "name": "📹小苹果｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "SZ", "name": "📹山楂 4K影视", "type": 3, "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"},

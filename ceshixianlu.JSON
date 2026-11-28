@@ -18,7 +18,7 @@
 
     {
       "key": "v3_py_kanke",
-      "name": "📹看客｜4K影视",
+      "name": "🦊看客｜直链",
       "type": 3,
       "api": "https://gitee.com/q309972108/tv/raw/master/tv/js/skapp.py",
       "searchable": 1,
@@ -37,7 +37,7 @@
   
     {
       "key": "v3_js_xinshanlei",
-      "name": "🦊新闪雷｜MP4直连",
+      "name": "🦊新闪雷｜MP直连",
       "type": 3,
       "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
       "ext": "https://qist.wyfc.qzz.io/js/新闪雷.js",
@@ -47,51 +47,11 @@
       "changeable": 1
     },
   
-    {
-      "key": "v3_js_qukanba",
-      "name": "🦊去看吧｜高清动漫",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/去看吧.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "v3_js_caigou",
-      "name": "🦊搜狗官源｜直连JS",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/菜狗.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
 
-    {
-      "key": "v3_vod_jianan",
-      "name": "⚡建安｜直连秒播",
-      "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
-      "key": "v3_vod_baidu",
-      "name": "⚡百度｜直连秒播",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-  
+   
+
+   
+
     {"key": "gh_py_huayi", "name": "📹华谊｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/qist/tvbox/master/py/华谊影视.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "gh_py_xpg", "name": "📹小苹果｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "SZ", "name": "📹山楂 4K影视", "type": 3, "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"},

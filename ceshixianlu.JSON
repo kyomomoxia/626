@@ -14,7 +14,7 @@
     {"name": "📺发发直播", "type": 1, "url": "https://445569.pages.dev/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"}
   ],
   "sites": [
-    {"key": "豆瓣2", "name": "💖专业影音💖十月揽星⭐", "type": 3, "api": "csp_Douban", "searchable": 0},
+    {"key": "豆瓣2", "name": "💖专业影音💖星辰光影⭐", "type": 3, "api": "csp_Douban", "searchable": 0},
     {"key": "gh_py_huayi", "name": "📹华谊｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/qist/tvbox/master/py/华谊影视.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "gh_py_xpg", "name": "📹小苹果｜4K影视", "type": 3, "api": "https://wget.la/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "SZ", "name": "📹山楂 4K影视", "type": 3, "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"},

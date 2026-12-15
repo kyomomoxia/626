@@ -6,6 +6,7 @@
   "lives": [
   {"name": "📺地方直播", "type": 0, "playerType": 2, "url": "https://cdn.jsdmirror.com/gh/Kimentanm/aptv@master/m3u/iptv.m3u"},
     {"name": "📺momo直播", "type": 0, "url": "https://kyomomo.top/IPTV.txt"},
+{"name": "📺 秒开直播(含4K/咪咕)", "type": 0, "url": "http://43.136.29.168:1905/123321/interface.m3u", "playerType": 2, "epg": "http://43.136.29.168:1905/123321/playback.xml"},
 {"name": "📺 qist自用直播", "type": 0, "url": "https://qist.wyfc.qzz.io/tv.txt", "playerType": 2, "ua": "okhttp/3.8.1", "timeout": 20, "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"},
     {"name": "📺 精选频道（APTV）", "type": 0, "url": "https://cdn.jsdmirror.com/gh/Kimentanm/aptv@master/m3u/iptv.m3u", "playerType": 1, "ua": "okhttp/3.15"},
     {"name": "📺 南风直播（TXT备用）", "type": 0, "url": "https://cdn.jsdmirror.com/gh/yoursmile66/TVBox@main/live.txt", "playerType": 1, "ua": "okhttp/3.15"},

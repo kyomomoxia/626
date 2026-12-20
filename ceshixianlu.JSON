@@ -20,8 +20,11 @@
     {"key": "豆瓣2", "name": "💖专业影音💖星辰光影⭐", "type": 3, "api": "csp_Douban", "searchable": 0},
     
     {"key": "红果短剧", "name": "🎬红果短剧｜qist新版", "type": 3, "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/红果短剧.py", "genre": "shortdrama", "searchable": 1, "quickSearch": 1, "filterable": 1},
-    {"key": "py_hongguo", "name": "🎬红果短剧｜clun备用", "type": 3, "api": "https://clun.top/py/hongguo.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
+    {"key": "py_pianku4k", "name": "📹片库4K｜clun", "type": 3, "api": "https://clun.top/py/pianku4k.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "py_gqdb4k", "name": "📹高清点播4K｜hy", "type": 3, "api": "https://raw.githubusercontent.com/hy5528/tvbox/main/py/高清点播4K.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "py_guazi", "name": "📹瓜子影视｜clun", "type": 3, "api": "https://clun.top/py/guazi.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "py_jsdb", "name": "📹金陵影视｜qist", "type": 3, "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/jsdb.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+   
 
 {"key": "app_xpg_1203", "name": "📹小苹果｜最新jar", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;532f1eda7e59efac9736776f26709235", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "0"}},
 {"key": "app_xpg_xs", "name": "📹小苹果｜潇洒jar备", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/wildwolfkisskill/tvboxyuan/master/xiaosa/spider.jar;md5;c6985455e2cf0029e7901288a84f1e81", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "0"}},

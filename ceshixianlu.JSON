@@ -28,10 +28,7 @@
 {"key": "py_qiyoudy", "name": "🍌奇优影视[py]", "type": 3, "api": "https://clun.top/py/qiyoudy.py", "searchable": 1, "quickSearch": 0, "filterable": 1},
 {"key": "py_4KAV", "name": "🍌4KAV[py]", "type": 3, "api": "https://clun.top/py/4KAV.py", "quickSearch": 1, "searchable": 1, "filterable": 1},
 {"key": "py_juzong", "name": "🍌剧踪[py]", "type": 3, "api": "https://clun.top/py/juzong.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-{"key": "py_ysttv", "name": "🍌影视天堂[py]", "type": 3, "api": "https://clun.top/py/ysttv.py", "searchable": 1, "quickSearch": 0, "filterable": 1, "ext": {"host": "https://ysttv.com", "pageFmt": "", "searchFmt": ""}},
-{"key": "py_pianku4k", "name": "🍌片库[py]", "type": 3, "api": "https://clun.top/py/pianku4k.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
 {"key": "py_pufferfish", "name": "🍌河豚[py]", "type": 3, "api": "https://clun.top/py/pufferfish.py"},
-{"key": "py_yinhuaone", "name": "🍌樱花｜动漫", "type": 3, "api": "https://clun.top/py/yinhuaone.py", "quickSearch": 1, "filterable": 1},
 {"key": "py_kkys", "name": "🍌可可追剧[py]", "type": 3, "api": "https://clun.top/py/kkys.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
 
 

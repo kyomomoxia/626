@@ -18,71 +18,34 @@
   ],
   "sites": [
     {"key": "豆瓣2", "name": "💖专业影音💖星辰光影⭐", "type": 3, "api": "csp_Douban", "searchable": 0},
+
+
 {"key": "app_xpg_1203", "name": "📹小苹果｜最新jar", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;532f1eda7e59efac9736776f26709235", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "0"}},
-    {"key": "app_xpg_xs", "name": "📹小苹果｜潇洒jar备", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/wildwolfkisskill/tvboxyuan/master/xiaosa/spider.jar;md5;c6985455e2cf0029e7901288a84f1e81", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "0"}},
-    {"key": "app_huayi_123", "name": "📹华谊｜123备胎", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/wildwolfkisskill/tvboxyuan/master/xiaosa/spider.jar;md5;c6985455e2cf0029e7901288a84f1e81", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "华谊", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCp9Ek4wIlQAtwFnuBRlsFiow2tr+4UOciGeNKbY7nL74etUqUb6fvpOSOHhFEfaWlfwUpOB17x3JEL3No19nfjCeVYrYPjlJcgoqUWH/tfIfFAQWvtxBIBlKazkhw8d3ChysWmeWRikKqkBsVRY4oqNPuj4sjm6Zult0U4I4prRQIDAQAB", "dataKey": "NDBYSZR1DMRRZ05NSUCWEJNIYWLBPT0=", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.muyue.tool", "host": "", "site": "https://vip.123pan.cn/1851089669/oss/az5.txt", "version": "1.0.0.4", "decrypt": "1"}},
+{"key": "app_xpg_xs", "name": "📹小苹果｜潇洒jar备", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/wildwolfkisskill/tvboxyuan/master/xiaosa/spider.jar;md5;c6985455e2cf0029e7901288a84f1e81", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "0"}},
+{"key": "app_huayi_123", "name": "📹华谊｜123备胎", "type": 3, "api": "csp_AppDrama", "jar": "https://raw.githubusercontent.com/wildwolfkisskill/tvboxyuan/master/xiaosa/spider.jar;md5;c6985455e2cf0029e7901288a84f1e81", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "ext": {"appName": "华谊", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCp9Ek4wIlQAtwFnuBRlsFiow2tr+4UOciGeNKbY7nL74etUqUb6fvpOSOHhFEfaWlfwUpOB17x3JEL3No19nfjCeVYrYPjlJcgoqUWH/tfIfFAQWvtxBIBlKazkhw8d3ChysWmeWRikKqkBsVRY4oqNPuj4sjm6Zult0U4I4prRQIDAQAB", "dataKey": "NDBYSZR1DMRRZ05NSUCWEJNIYWLBPT0=", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.muyue.tool", "host": "", "site": "https://vip.123pan.cn/1851089669/oss/az5.txt", "version": "1.0.0.4", "decrypt": "1"}},
+{"key": "非凡", "name": "🍌影视 • 非凡[直连]", "type": 1, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "categories": ["动作片", "喜剧片", "爱情片", "科幻片", "恐怖片", "剧情片", "战争片", "国产剧", "香港剧", "韩国剧", "欧美剧", "记录片", "台湾剧", "日本剧", "海外剧", "泰国剧", "大陆综艺", "港台综艺", "日韩综艺", "欧美综艺", "国产动漫", "日韩动漫", "欧美动漫", "港台动漫", "海外动漫"]},
+{"key": "百度", "name": "🍌百度", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list", "searchable": 1, "filterable": 0, "categories": ["国产动漫", "日韩动漫", "大陆剧", "欧美剧", "韩剧", "日剧", "动作片", "喜剧片", "爱情片", "科幻片", "恐怖片", "剧情片", "战争片"], "header": {"User-Agent": "Mozilla/5.0"}},
+{"key": "建安采集", "name": "🍌影视 • 建安", "type": 1, "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod", "style": {"type": "rect", "ratio": 1.33}, "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "playerType": 2},
+{"key": "zy360", "name": "🍌影视 • 360", "type": 1, "api": "https://360zy.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
+{"key": "旺旺影视", "name": "🍌旺旺 • 影视", "type": 3, "api": "csp_Wwys", "ext": "https://vip.wwgz.cn:5200", "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;8deffa678a240a19633bc959339da188"},
+{"key": "苹果", "name": "🍌苹果 • APP", "type": 3, "api": "csp_AppDrama", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "1"}, "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;8deffa678a240a19633bc959339da188"},
+{"key": "py_maple", "name": "🍌枫叶[py]", "type": 3, "api": "https://clun.top/py/maple.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {}},
+{"key": "py_dsystv", "name": "🍌袋鼠影视[py]", "type": 3, "api": "https://clun.top/py/dsystv.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {"host": "https://dsystv.com"}},
+{"key": "apple", "name": "🍌apple[js]", "type": 3, "api": "https://clun.top/js/apple.js"},
+{"key": "py_qiyoudy", "name": "🍌奇优影视[py]", "type": 3, "api": "https://clun.top/py/qiyoudy.py", "searchable": 1, "quickSearch": 0, "filterable": 1},
+{"key": "py_ppnix", "name": "🍌PPnix[py]", "type": 3, "api": "https://clun.top/py/ppnix.py"},
+{"key": "py_bubuzhuiju", "name": "🍌布布追剧[py]", "type": 3, "api": "https://clun.top/py/bubuzhuiju.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+{"key": "py_4KAV", "name": "🍌4KAV[py]", "type": 3, "api": "https://clun.top/py/4KAV.py", "quickSearch": 1, "searchable": 1, "filterable": 1},
+{"key": "py_奇优动漫", "name": "🍌奇优动漫[py]", "type": 3, "api": "https://clun.top/py/奇优动漫.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 5, "ext": ""},
+{"key": "py_fqdm", "name": "🍌番茄动漫[py]", "type": 3, "api": "https://clun.top/py/fqdm.py", "playerType": 2},
+{"key": "py_huavod", "name": "🍌华视[py]", "type": 3, "api": "https://clun.top/py/huavod.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+{"key": "py_juzong", "name": "🍌剧踪[py]", "type": 3, "api": "https://clun.top/py/juzong.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+{"key": "py_ysttv", "name": "🍌影视天堂[py]", "type": 3, "api": "https://clun.top/py/ysttv.py", "searchable": 1, "quickSearch": 0, "filterable": 1, "ext": {"host": "https://ysttv.com", "pageFmt": "", "searchFmt": ""}},
+{"key": "py_pianku4k", "name": "🍌片库[py]", "type": 3, "api": "https://clun.top/py/pianku4k.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
+{"key": "py_pufferfish", "name": "🍌河豚[py]", "type": 3, "api": "https://clun.top/py/pufferfish.py"},
+{"key": "py_yinhuaone", "name": "🍌樱花｜动漫", "type": 3, "api": "https://clun.top/py/yinhuaone.py", "quickSearch": 1, "filterable": 1},
+{"key": "py_kkys", "name": "🍌可可追剧[py]", "type": 3, "api": "https://clun.top/py/kkys.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
 
-    {"key": "非凡", "name": "影视 • 非凡[直连]", "type": 1, "api": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "categories": ["动作片", "喜剧片", "爱情片", "科幻片", "恐怖片", "剧情片", "战争片", "国产剧", "香港剧", "韩国剧", "欧美剧", "记录片", "台湾剧", "日本剧", "海外剧", "泰国剧", "大陆综艺", "港台综艺", "日韩综艺", "欧美综艺", "国产动漫", "日韩动漫", "欧美动漫", "港台动漫", "海外动漫"]},
-    {"key": "百度", "name": "百度", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list", "searchable": 1, "filterable": 0, "categories": ["国产动漫", "日韩动漫", "大陆剧", "欧美剧", "韩剧", "日剧", "动作片", "喜剧片", "爱情片", "科幻片", "恐怖片", "剧情片", "战争片"], "header": {"User-Agent": "Mozilla/5.0"}},
-    {"key": "建安采集", "name": "影视 • 建安", "type": 1, "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod", "style": {"type": "rect", "ratio": 1.33}, "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1, "playerType": 2},
-    {"key": "zy360", "name": "影视 • 360", "type": 1, "api": "https://360zy.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
-    {"key": "旺旺影视", "name": "旺旺 • 影视", "type": 3, "api": "csp_Wwys", "ext": "https://vip.wwgz.cn:5200", "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;8deffa678a240a19633bc959339da188"},
-    {"key": "苹果", "name": "苹果 • APP", "type": 3, "api": "csp_AppDrama", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {"appName": "小苹果", "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB", "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==", "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E", "pkg": "com.juechufsh.android.xpg1", "host": "", "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt", "version": "1.0.0.3", "decrypt": "1"}, "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;8deffa678a240a19633bc959339da188"},
-  
-      {"key": "py_maple", "name": "枫叶[py]", "type": 3, "api": "https://clun.top/py/maple.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {}},
-
-    {"key": "py_dsystv", "name": "袋鼠影视[py]", "type": 3, "api": "https://clun.top/py/dsystv.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {"host": "https://dsystv.com"}},
-
-    {"key": "py_oule", "name": "欧乐影院[py]", "type": 3, "api": "https://clun.top/py/oule.py", "searchable": 1, "quickSearch": 1, "changeable": 1},
-
-    {"key": "apple", "name": "apple[js]", "type": 3, "api": "https://clun.top/js/apple.js"},
-
-      {"key": "py_qiyoudy", "name": "奇优影视[py]", "type": 3, "api": "https://clun.top/py/qiyoudy.py", "searchable": 1, "quickSearch": 0, "filterable": 1},
-
-    {"key": "py_ppnix", "name": "PPnix[py]", "type": 3, "api": "https://clun.top/py/ppnix.py"},
-
-    {"key": "py_bubuzhuiju", "name": "布布追剧[py]", "type": 3, "api": "https://clun.top/py/bubuzhuiju.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
-    {"key": "py_duoduo", "name": "多多影视[py]", "type": 3, "api": "https://clun.top/py/duoduo.py", "searchable": 1, "quickSearch": 1, "changeable": 1},
-
-  
-    {"key": "py_mifun", "name": "MiFun｜动漫", "type": 3, "api": "https://clun.top/py/mifun.py", "quickSearch": 1, "filterable": 1, "playerType": 2},
-
-    {"key": "无尽", "name": "无尽 | 采集", "type": 1, "api": "https://api.wujinapi.net/api.php/provide/vod/", "quickSearch": 1, "searchable": 1, "changeable": 1},
-
-    {"key": "py_4KAV", "name": "4KAV[py]", "type": 3, "api": "https://clun.top/py/4KAV.py", "quickSearch": 1, "searchable": 1, "filterable": 1},
-
-    {"key": "py_奇优动漫", "name": "奇优动漫[py]", "type": 3, "api": "https://clun.top/py/奇优动漫.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 5, "ext": ""},
-
-    {"key": "py_fqdm", "name": "番茄动漫[py]", "type": 3, "api": "https://clun.top/py/fqdm.py", "playerType": 2},
-
-  
-    {"key": "py_huavod", "name": "华视[py]", "type": 3, "api": "https://clun.top/py/huavod.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
-    {"key": "py_juzong", "name": "剧踪[py]", "type": 3, "api": "https://clun.top/py/juzong.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
-    {"key": "py_ysttv", "name": "影视天堂[py]", "type": 3, "api": "https://clun.top/py/ysttv.py", "searchable": 1, "quickSearch": 0, "filterable": 1, "ext": {"host": "https://ysttv.com", "pageFmt": "", "searchFmt": ""}},
-
-     {"key": "py_pianku4k", "name": "片库[py]", "type": 3, "api": "https://clun.top/py/pianku4k.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
-   
-    {"key": "py_pufferfish", "name": "河豚[py]", "type": 3, "api": "https://clun.top/py/pufferfish.py"},
-
-
-    {"key": "优质", "name": "优质 | 采集", "type": 1, "api": "https://api.yyzy-tv.vip/inc/apijson.php", "quickSearch": 1, "searchable": 1, "changeable": 1},
-
-  
-  
-    {"key": "py_hongguo", "name": "红果[py]", "type": 3, "api": "https://clun.top/py/hongguo.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
-  
-     {"key": "py_yinhuaone", "name": "樱花｜动漫", "type": 3, "api": "https://clun.top/py/yinhuaone.py", "quickSearch": 1, "filterable": 1},
-
-      {"key": "py_libvio", "name": "LIBVIO[py]", "type": 3, "api": "https://clun.top/py/libvio.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
-
-    {"key": "py_guazi", "name": "瓜子[py]", "type": 3, "api": "https://clun.top/py/guazi.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {}},
-
-   {"key": "py_kkys", "name": "可可追剧[py]", "type": 3, "api": "https://clun.top/py/kkys.py", "searchable": 1, "quickSearch": 1, "filterable": 1},
 
        {"key": "gh_py_huayi", "name": "📹华谊｜4K影视", "type": 3, "api": "https://cdn.jsdmirror.com/gh/kyomomoxia/TVBOX@main/assets/py/83d9773bf840.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
     {"key": "gh_py_xpg", "name": "📹小苹果｜4K影视", "type": 3, "api": "https://cdn.jsdmirror.com/gh/kyomomoxia/TVBOX@main/assets/py/cbb4220f06db.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},

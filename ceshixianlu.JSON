@@ -1,7 +1,8 @@
 {
   "wallpaper": "https://t.alcy.cc/fj",
   "logo": "http://img.alicdn.com/bao/uploaded/i2/O1CN01o1cUjZ1h03ZzqqW2W_!!2-mytaobao.png",
-  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/0801/00/359c60089176c437e74e96d685b8a72e.jpg;md5;182f3ff054e1a255420840f83b553fe4",
+ "spider": "https://cdn.jsdmirror.com/gh/kyomomoxia/626@main/res_1229.txt;md5;182f3ff054e1a255420840f83b553fe4",
+
   "warningText": "专业影音提示:\n😀接口长期维护 \n😀接口请勿传播",
   "lives": [
   {"name": "📺地方直播", "type": 0, "playerType": 2, "url": "https://cdn.jsdmirror.com/gh/Kimentanm/aptv@master/m3u/iptv.m3u"},
